@@ -28,7 +28,10 @@ func get_input() -> void:
 func animation() -> void:
 	if direction != Vector2.ZERO:
 		move_state_machine.travel('move')
-		anim_tree.set("parameters/MoveStateMachine/move/blend_position", direction)
-		anim_tree.set("parameters/MoveStateMachine/idle/blend_position", direction)
+		var target_vector: Vector2 = Vector2(round(direction.x),round(direction.y))
+		anim_tree.set("parameters/MoveStateMachine/move/blend_position", target_vector)
+		anim_tree.set("parameters/MoveStateMachine/idle/blend_position", target_vector)
+		AudioManager.sfx_play(AudioManager.SFX.WALK)
 	else:
 		move_state_machine.travel('idle')
+		AudioManager.sfx_stop(AudioManager.SFX.WALK)

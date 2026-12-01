@@ -11,18 +11,45 @@ config_version=5
 [application]
 
 config/name="Heart of Melody"
-run/main_scene="uid://c65hx1tw1a3u6"
+run/main_scene="uid://v46ip5vkswe3"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0.14117648, 0.14117648, 0.14117648, 0)
+boot_splash/stretch_mode=4
+boot_splash/image="uid://daa4btuayqrjn"
+config/icon="uid://bphbyy6n0kgdr"
+boot_splash/minimum_display_time=1500
+
+[audio]
+
+buses/default_bus_layout="uid://bj131k8yf5axj"
+
+[autoload]
+
+AudioManager="*uid://8di1aqgcq2dy"
 
 [display]
 
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/sprite_forge/plugin.cfg")
+enabled=PackedStringArray("res://addons/sprite_editor/plugin.cfg", "res://addons/sprite_forge/plugin.cfg")
+
+[file_customization]
+
+folder_colors={
+"res://addons/": "gray",
+"res://audio/": "green",
+"res://global/": "red",
+"res://graphics/": "orange",
+"res://graphics/characters/kokoro/": "yellow",
+"res://other/": "gray",
+"res://scenes/": "blue",
+"res://scripts/": "purple"
+}
 
 [input]
 
@@ -64,6 +91,21 @@ skill_roll_down={
 skill_roll_up={
 "deadzone": 0.2,
 "events": [Object(InputEventMouseButton,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"button_mask":0,"position":Vector2(0, 0),"global_position":Vector2(0, 0),"factor":1.0,"button_index":4,"canceled":false,"pressed":false,"double_click":false,"script":null)
+]
+}
+skill_1={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":49,"key_label":0,"unicode":49,"location":0,"echo":false,"script":null)
+]
+}
+skill_2={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":50,"key_label":0,"unicode":50,"location":0,"echo":false,"script":null)
+]
+}
+skill_3={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":51,"key_label":0,"unicode":51,"location":0,"echo":false,"script":null)
 ]
 }
 

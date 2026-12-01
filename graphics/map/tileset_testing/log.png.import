@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bxfkvwt3ehkdx"
-path="res://.godot/imported/icon.png-83a82093929e5d132b3c9ad8a6bdb131.ctex"
+uid="uid://5y2d4m8xehge"
+path="res://.godot/imported/log.png-c468b3e0c2dcaee35face3bb7eb8d9cc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://plugin/sprite-editor/addons/sprite_editor/icon.png"
-dest_files=["res://.godot/imported/icon.png-83a82093929e5d132b3c9ad8a6bdb131.ctex"]
+source_file="res://graphics/map/tileset_testing/log.png"
+dest_files=["res://.godot/imported/log.png-c468b3e0c2dcaee35face3bb7eb8d9cc.ctex"]
 
 [params]
 
