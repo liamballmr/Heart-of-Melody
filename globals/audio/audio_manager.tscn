@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://8di1aqgcq2dy"]
 
-[ext_resource type="Script" uid="uid://bn48yq8fgj8b1" path="res://global/Audio.gd" id="1_siwhy"]
+[ext_resource type="Script" uid="uid://bn48yq8fgj8b1" path="res://scripts/Audio.gd" id="1_siwhy"]
 [ext_resource type="AudioStream" uid="uid://cwe2hmdw3ueo8" path="res://audio/testing/walk.mp3" id="2_2b24j"]
+
 
 [node name="AudioManager" type="Node" unique_id=1606691829]
 script = ExtResource("1_siwhy")

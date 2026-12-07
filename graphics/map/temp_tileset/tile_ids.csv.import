@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b4eiy8pgc8wnv"
+
+[deps]
+
+files=["res://graphics/map/temp_tileset/tile_ids.col.translation", "res://graphics/map/temp_tileset/tile_ids.row.translation", "res://graphics/map/temp_tileset/tile_ids.key.translation", "res://graphics/map/temp_tileset/tile_ids.用途.translation"]
+
+source_file="res://graphics/map/temp_tileset/tile_ids.csv"
+dest_files=["res://graphics/map/temp_tileset/tile_ids.col.translation", "res://graphics/map/temp_tileset/tile_ids.row.translation", "res://graphics/map/temp_tileset/tile_ids.key.translation", "res://graphics/map/temp_tileset/tile_ids.用途.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true
