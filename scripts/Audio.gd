@@ -2,9 +2,9 @@ extends Node
 
 enum BGM {
 	NONE,
-	MAP_1,
-	MAP_2,
-	MAP_3,
+	KOKORO,
+	MAZE,
+	RABBIT_VILLAGE,
 }
 
 enum SFX {

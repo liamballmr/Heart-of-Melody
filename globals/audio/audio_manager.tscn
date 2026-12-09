@@ -2,10 +2,17 @@
 
 [ext_resource type="Script" uid="uid://bn48yq8fgj8b1" path="res://scripts/Audio.gd" id="1_siwhy"]
 [ext_resource type="AudioStream" uid="uid://cwe2hmdw3ueo8" path="res://audio/testing/walk.mp3" id="2_2b24j"]
-
+[ext_resource type="AudioStream" uid="uid://b01qyfnkqv64r" path="res://audio/Kokoro.mp3" id="2_qfplg"]
+[ext_resource type="AudioStream" uid="uid://c1s31tn05u21o" path="res://audio/Maze.mp3" id="3_78ceg"]
+[ext_resource type="AudioStream" uid="uid://b6ujtny5istn5" path="res://audio/Rabbit_Village.mp3" id="4_j2eth"]
 
 [node name="AudioManager" type="Node" unique_id=1606691829]
 script = ExtResource("1_siwhy")
+bgm_library = Dictionary[int, AudioStream]({
+1: ExtResource("2_qfplg"),
+2: ExtResource("3_78ceg"),
+3: ExtResource("4_j2eth")
+})
 sfx_library = Dictionary[int, AudioStream]({
 0: ExtResource("2_2b24j")
 })
